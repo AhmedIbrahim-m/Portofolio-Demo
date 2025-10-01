@@ -1,0 +1,6 @@
+Ahmed Ibrahim - CV Placeholder
+
+Replace this file with a PDF named `Ahmed_Ibrahim_CV.pdf`.
+The Download CV button will download this file.
+
+

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ahmed Ibrahim | Full-Stack Software Engineer</title>
+    <meta name="description" content="Portfolio of Ahmed Ibrahim, Full-Stack Software Engineer specializing in .NET Core, React, and SQL Server." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="logo" href="#top" aria-label="Ahmed Ibrahim home">
+          <span class="logo__mark">AI</span>
+          <span class="logo__text">Ahmed Ibrahim</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="section hero reveal" aria-label="Hero">
+        <div class="container hero__inner">
+          <div class="hero__text">
+            <p class="eyebrow">Full-Stack Software Engineer</p>
+            <h1 class="hero__title">Ahmed Ibrahim</h1>
+            <p class="hero__tagline">Building scalable web applications with .NET, React, and SQL Server</p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="assets/cv/placeholder.txt" download="Ahmed_Ibrahim_CV.pdf">Download CV</a>
+              <a class="btn btn--ghost" href="#projects">View Projects</a>
+            </div>
+          </div>
+          <div class="hero__visual" aria-hidden="true">
+            <div class="avatar">
+              <div class="avatar__ring"></div>
+              <div class="avatar__shape"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section section--alt reveal" aria-label="About Me">
+        <div class="container">
+          <h2 class="section__title">About Me</h2>
+          <p class="section__lead">
+            I am a passionate Full-Stack Software Engineer with over 3 years of experience building end-to-end web applications. Skilled in both front-end and back-end technologies, I enjoy solving complex problems and delivering high-quality software solutions. I specialize in .NET Core, Entity Framework, React, and SQL Server.
+          </p>
+          <ul class="list">
+            <li>Translate business requirements into scalable, secure, and maintainable solutions.</li>
+            <li>Design RESTful APIs, integrate third-party services, and automate CI/CD workflows.</li>
+            <li>Write clean, testable code and promote best practices through code reviews.</li>
+          </ul>
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__num">3+ yrs</div>
+              <div class="stat__label">Experience</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">12+</div>
+              <div class="stat__label">Projects Delivered</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">.NET • React</div>
+              <div class="stat__label">Primary Stack</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section reveal" aria-label="Skills">
+        <div class="container">
+          <h2 class="section__title">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill">
+              <h3>Front-End</h3>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Bootstrap</li>
+              </ul>
+              <p class="skill__note">SPA development, component-driven UIs, responsive design.</p>
+            </div>
+            <div class="skill">
+              <h3>Back-End</h3>
+              <ul>
+                <li>.NET Core</li>
+                <li>Entity Framework</li>
+                <li>LINQ</li>
+                <li>RESTful APIs</li>
+              </ul>
+              <p class="skill__note">Domain-driven design, async programming, identity & JWT auth.</p>
+            </div>
+            <div class="skill">
+              <h3>Databases</h3>
+              <ul>
+                <li>SQL Server</li>
+                <li>MongoDB</li>
+              </ul>
+              <p class="skill__note">Schema design, indexing, query optimization, migrations.</p>
+            </div>
+            <div class="skill">
+              <h3>Tools</h3>
+              <ul>
+                <li>Git</li>
+                <li>Docker</li>
+                <li>Postman</li>
+                <li>Azure</li>
+              </ul>
+              <p class="skill__note">CI/CD pipelines, containerization, API testing, cloud deployments.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section section--alt reveal" aria-label="Projects">
+        <div class="container">
+          <h2 class="section__title">Projects</h2>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card__media" role="img" aria-label="E-Commerce Platform screenshot placeholder"></div>
+              <div class="card__body">
+                <h3 class="card__title">E-Commerce Platform</h3>
+                <p class="card__text">Built with .NET Core, React, SQL Server. Features product catalog, shopping cart, and order management.</p>
+                <ul class="list list--compact">
+                  <li>Implemented secure authentication and role-based authorization.</li>
+                  <li>Optimized SQL queries and added caching for faster load times.</li>
+                  <li>Integrated payment gateway and email notifications.</li>
+                </ul>
+                <div class="card__tags">
+                  <span>.NET Core</span><span>React</span><span>SQL Server</span>
+                </div>
+                <div class="card__actions">
+                  <a class="btn btn--small btn--primary" href="#" aria-disabled="true">Live Demo</a>
+                  <a class="btn btn--small btn--ghost" href="#" aria-disabled="true">View Code</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card__media" role="img" aria-label="Task Management App screenshot placeholder"></div>
+              <div class="card__body">
+                <h3 class="card__title">Task Management App</h3>
+                <p class="card__text">Developed with React and Node.js, enabling users to create, assign, and track tasks in real-time.</p>
+                <ul class="list list--compact">
+                  <li>Real-time updates using WebSockets for task status changes.</li>
+                  <li>Kanban board UI with drag-and-drop interactions.</li>
+                  <li>RESTful API with JWT-based authentication.</li>
+                </ul>
+                <div class="card__tags">
+                  <span>React</span><span>Node.js</span><span>WebSockets</span>
+                </div>
+                <div class="card__actions">
+                  <a class="btn btn--small btn--primary" href="#" aria-disabled="true">Live Demo</a>
+                  <a class="btn btn--small btn--ghost" href="#" aria-disabled="true">View Code</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card__media" role="img" aria-label="Portfolio Website screenshot placeholder"></div>
+              <div class="card__body">
+                <h3 class="card__title">Portfolio Website</h3>
+                <p class="card__text">A personal portfolio site showcasing skills and projects, built with React and Tailwind CSS.</p>
+                <ul class="list list--compact">
+                  <li>Responsive layout with accessible navigation and focus states.</li>
+                  <li>Reusable components and utility-first styling.</li>
+                  <li>Deployed to a CDN with automated builds.</li>
+                </ul>
+                <div class="card__tags">
+                  <span>React</span><span>Tailwind CSS</span>
+                </div>
+                <div class="card__actions">
+                  <a class="btn btn--small btn--primary" href="#" aria-disabled="true">Live Demo</a>
+                  <a class="btn btn--small btn--ghost" href="#" aria-disabled="true">View Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section reveal" aria-label="Experience">
+        <div class="container">
+          <h2 class="section__title">Experience</h2>
+          <div class="timeline">
+            <div class="timeline__item">
+              <div class="timeline__point"></div>
+              <div class="timeline__content">
+                <h3>Software Engineer – Tech Solutions Inc.</h3>
+                <p class="timeline__meta">2022 – Present</p>
+                <p>Worked on developing enterprise-level applications using .NET Core, React, and SQL Server. Implemented REST APIs and optimized database queries.</p>
+                <ul class="list list--compact">
+                  <li>Reduced average API response time by 35% via caching and query tuning.</li>
+                  <li>Led migration to .NET 7 and improved CI/CD pipelines on Azure.</li>
+                  <li>Collaborated cross-functionally to deliver features on a two-week cadence.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__point"></div>
+              <div class="timeline__content">
+                <h3>Junior Developer – WebCraft</h3>
+                <p class="timeline__meta">2020 – 2022</p>
+                <p>Assisted in front-end development with React and Bootstrap, collaborated with the backend team, and deployed applications to Azure.</p>
+                <ul class="list list--compact">
+                  <li>Built reusable React components and improved Lighthouse accessibility scores.</li>
+                  <li>Contributed to REST API integration and client-side state management.</li>
+                  <li>Helped set up Azure pipelines for staging and production releases.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section section--alt reveal" aria-label="Education">
+        <div class="container">
+          <h2 class="section__title">Education</h2>
+          <ul class="edu-list">
+            <li>
+              <h3>B.Sc. in Computer Science – Alexandria University</h3>
+              <p class="edu__meta">2016 – 2020</p>
+              <p class="section__subtle">Relevant coursework:</p>
+              <ul class="list list--compact">
+                <li>Data Structures & Algorithms</li>
+                <li>Database Systems</li>
+                <li>Operating Systems</li>
+                <li>Software Engineering</li>
+                <li>Computer Networks</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section reveal" aria-label="Contact">
+        <div class="container">
+          <h2 class="section__title">Contact</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:ahmed.ibrahim@example.com">ahmed.ibrahim@example.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Location</span>
+              <span>Alexandria, Egypt</span>
+            </li>
+            <li>
+              <span class="contact-label">Availability</span>
+              <span>Open to full-time and freelance opportunities</span>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/ahmed-ibrahim" target="_blank" rel="noreferrer noopener">linkedin.com/in/ahmed-ibrahim</a>
+            </li>
+            <li>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/ahmedibrahim" target="_blank" rel="noreferrer noopener">github.com/ahmedibrahim</a>
+            </li>
+          </ul>
+          <p class="section__subtle">Prefer email for the fastest response. I typically reply within 1–2 business days.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Ahmed Ibrahim. All rights reserved.</p>
+        <a href="#top" class="to-top" aria-label="Back to top">↑</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+  </html>
+
+
